@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="zh-Hans">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="preload" as="fetch" href="/CUHKnow/events.json" crossorigin="anonymous" />
+    <link rel="preload" as="fetch" href="/CUHKnow/featured.json" crossorigin="anonymous" />
+    <link rel="preload" as="fetch" href="/CUHKnow/sources.json" crossorigin="anonymous" />
+    <link rel="icon" type="image/svg+xml" href="/CUHKnow/favicon.svg" />
+    <script>
+      let theme
+      try { theme = localStorage.getItem('cuhknow:theme:v1') } catch {}
+      const dark = theme === 'dark' || (theme !== 'light' && matchMedia('(prefers-color-scheme: dark)').matches)
+      document.documentElement.dataset.theme = dark ? 'dark' : 'light'
+      document.documentElement.style.colorScheme = dark ? 'dark' : 'light'
+    </script>
+    <title>CUHKnow 山城知事</title>
+    <script type="module" crossorigin src="/CUHKnow/assets/index-Bc-7urmy.js"></script>
+    <link rel="stylesheet" crossorigin href="/CUHKnow/assets/index-DueooPPm.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
