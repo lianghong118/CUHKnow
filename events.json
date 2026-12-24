@@ -3492,7 +3492,7 @@
         "en": "Application for “CV Clinic” Talk and One-on-one Consultation by CCC Mentor Programme"
       },
       "summary": {
-        "zh_hans": null,
+        "zh_hans": "崇基师友计划主办的简历讲座和一对一咨询。报名时上传简历，讲者会用电邮给意见。",
         "zh_hant": null,
         "en": null
       },
@@ -3523,12 +3523,12 @@
         "source_id": "ccc-web",
         "url": "https://www.ccc.cuhk.edu.hk/en/news_detail.php?cid=45&id=4193",
         "published_at": "2026-12-31",
-        "fetched_at": "2026-12-24T10:38:49+08:00"
+        "fetched_at": "2026-12-23T19:51:12+08:00"
       },
       "poster_page_url": "https://www.ccc.cuhk.edu.hk/en/news_detail.php?cid=45&id=4193",
       "review": {
-        "status": "auto",
-        "reviewed_at": null
+        "status": "approved",
+        "reviewed_at": "2026-12-23T20:20:00+08:00"
       },
       "image": {
         "url": "https://www.ccc.cuhk.edu.hk/attachment/upload/files/Student%20Development/Personal%20Growth/Mentor%20Programme/CV%20Clinic%202027_Poster.jpg",
@@ -3639,6 +3639,158 @@
         "width": 1080,
         "height": 1440
       }
+    },
+    {
+      "id": "cpdc-web-9e706d9e81",
+      "kind": "activity",
+      "category": "career-talk",
+      "title": {
+        "zh_hans": null,
+        "zh_hant": null,
+        "en": "2027 CUHK Careers Fair"
+      },
+      "summary": {
+        "zh_hans": "中大校园招聘会，一连三天，每天 11:30 至 17:00。3 月 2 日为会计、银行、顾问、政府及社福，3 日为消费品、教育、保险、媒体、地产等，4 日为航空、工程、资讯科技、物流等。行业分日为暂定安排。原文页面写给雇主，学生登记方法待公布。",
+        "zh_hant": null,
+        "en": null
+      },
+      "organizers": [
+        "cpdc"
+      ],
+      "organizer_text": null,
+      "audience": {
+        "scope": "unknown",
+        "colleges": [],
+        "faculties": [],
+        "note": null
+      },
+      "schedule": {
+        "status": "confirmed",
+        "start": "2027-03-02T11:30:00+08:00",
+        "end": "2027-03-04T17:00:00+08:00",
+        "raw_text": "2 - 4 March 2027 (Tuesday – Thursday) 11:30am – 5:00pm"
+      },
+      "venue": "G/F, Yasumoto International Academic Park (YIA)",
+      "registration": {
+        "required": "unknown",
+        "deadline_status": "tbc",
+        "deadline": null,
+        "url": null
+      },
+      "source": {
+        "source_id": "cpdc-web",
+        "url": "https://cpdc.osa.cuhk.edu.hk/en/2027cfemployer",
+        "published_at": null,
+        "fetched_at": "2026-12-23T20:20:00+08:00"
+      },
+      "poster_page_url": null,
+      "review": {
+        "status": "approved",
+        "reviewed_at": "2026-12-23T20:20:00+08:00"
+      },
+      "image": null
+    },
+    {
+      "id": "ccc-web-3836405d5a",
+      "kind": "activity",
+      "category": "global-exchange",
+      "title": {
+        "zh_hans": null,
+        "zh_hant": null,
+        "en": "“Ride in Qionglai, Sichuan · Adventure in Jiuzhaigou Valley” — Cycling for Love 2027"
+      },
+      "summary": {
+        "zh_hans": "香港中华基督教青年会主办、崇基书院转发的六天五夜四川行程，在邛崃骑行约 80 公里并到访九寨沟。费用 6,650 港元，另须筹款，全日制学生最少 200 港元。须为青年会会员，名额先到先得。",
+        "zh_hant": null,
+        "en": null
+      },
+      "organizers": [
+        "ccc"
+      ],
+      "organizer_text": null,
+      "audience": {
+        "scope": "unknown",
+        "colleges": [],
+        "faculties": [],
+        "note": "Members aged 12 - 70"
+      },
+      "schedule": {
+        "status": "confirmed",
+        "start": "2027-03-24",
+        "end": "2027-03-29",
+        "raw_text": "24 – 29 March 2027 (6 Days, 5 Nights)"
+      },
+      "venue": "Qionglai City & Jiuzhaigou Valley, Sichuan",
+      "registration": {
+        "required": "yes",
+        "deadline_status": "confirmed",
+        "deadline": "2027-01-04",
+        "url": "https://ymca.org.hk/cycling2027/"
+      },
+      "source": {
+        "source_id": "ccc-web",
+        "url": "https://www.ccc.cuhk.edu.hk/en/news_detail.php?cid=45&id=4257",
+        "published_at": "2026-12-22",
+        "fetched_at": "2026-12-23T20:20:00+08:00"
+      },
+      "poster_page_url": null,
+      "review": {
+        "status": "approved",
+        "reviewed_at": "2026-12-23T20:20:00+08:00"
+      },
+      "image": null
+    },
+    {
+      "id": "ccc-web-3552156170",
+      "kind": "notice",
+      "category": "scholarships-aid",
+      "title": {
+        "zh_hans": null,
+        "zh_hant": null,
+        "en": "FLY Award– Find a Learning Opportunity Yourself (Support students to participate in self-initiated learning abroad programmes )"
+      },
+      "summary": {
+        "zh_hans": "资助崇基学生参加自己找的短期境外项目，最多 10,000 港元或实际开支的一半，以较低者为准。须在项目开始前申请。",
+        "zh_hant": null,
+        "en": null
+      },
+      "organizers": [
+        "ccc"
+      ],
+      "organizer_text": null,
+      "audience": {
+        "scope": "restricted",
+        "colleges": [
+          "ccc"
+        ],
+        "faculties": [],
+        "note": "Chung Chi students"
+      },
+      "schedule": {
+        "status": "none",
+        "start": null,
+        "end": null,
+        "raw_text": null
+      },
+      "venue": null,
+      "registration": {
+        "required": "yes",
+        "deadline_status": "confirmed",
+        "deadline": "2027-02-15T23:59:00+08:00",
+        "url": "https://cloud.itsc.cuhk.edu.hk/webform/view.php?id=13749425"
+      },
+      "source": {
+        "source_id": "ccc-web",
+        "url": "https://www.ccc.cuhk.edu.hk/en/news_detail.php?cid=47&id=4263",
+        "published_at": "2026-12-23",
+        "fetched_at": "2026-12-23T20:20:00+08:00"
+      },
+      "poster_page_url": null,
+      "review": {
+        "status": "approved",
+        "reviewed_at": "2026-12-23T20:20:00+08:00"
+      },
+      "image": null
     }
   ]
 }
