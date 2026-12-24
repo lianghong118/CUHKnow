@@ -1,6 +1,14 @@
 {
   "ids": [
-    "ccc-web-32ba7dd62c",
-    "law-web-8f62151905"
-  ]
+    "library-web-002ea40260"
+  ],
+  "notes": {
+    "library-web-002ea40260": {
+      "until": "2027-01-01",
+      "zh_hans": "校史馆 12月24–27日、30日至1月1日休馆，28、29日开放 10:00–17:00",
+      "zh_hant": "校史館 12月24–27日、30日至1月1日休館，28、29日開放 10:00–17:00",
+      "en": "Gallery closed Dec 24–27 and Dec 30–Jan 1. Open Dec 28–29, 10:00–17:00.",
+      "source_url": "https://www.lib.cuhk.edu.hk/en/about/news/ugallery-wintersolstice-christmas-and-new-year-opening-hours/"
+    }
+  }
 }
