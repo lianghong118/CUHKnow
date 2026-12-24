@@ -5,10 +5,46 @@
   "notes": {
     "library-web-002ea40260": {
       "until": "2027-01-01",
-      "zh_hans": "校史馆 12月24–27日、30日至1月1日休馆，28、29日开放 10:00–17:00",
-      "zh_hant": "校史館 12月24–27日、30日至1月1日休館，28、29日開放 10:00–17:00",
-      "en": "Gallery closed Dec 24–27 and Dec 30–Jan 1. Open Dec 28–29, 10:00–17:00.",
+      "zh_hans": "假期只开 12月28、29日 10:00–17:00",
+      "zh_hant": "假期只開 12月28、29日 10:00–17:00",
+      "en": "Holiday opening: Dec 28–29 only, 10:00–17:00",
       "source_url": "https://www.lib.cuhk.edu.hk/en/about/news/ugallery-wintersolstice-christmas-and-new-year-opening-hours/"
+    }
+  },
+  "covers": {
+    "library-web-002ea40260": {
+      "zh_hans": {
+        "over": [
+          "中大研究院六十周年",
+          "专题展览"
+        ],
+        "lines": [
+          "凤翔六十荟学研",
+          "甲子齐心启新章"
+        ],
+        "place": "大学校史馆"
+      },
+      "zh_hant": {
+        "over": [
+          "中大研究院六十周年",
+          "專題展覽"
+        ],
+        "lines": [
+          "鳳翔六十薈學研",
+          "甲子齊心啟新章"
+        ],
+        "place": "大學校史館"
+      },
+      "en": {
+        "over": [
+          "Graduate School",
+          "60th Anniversary Exhibition"
+        ],
+        "lines": [
+          "A Legacy of Scholarship"
+        ],
+        "place": "CUHK History Gallery"
+      }
     }
   }
 }
